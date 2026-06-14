@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-06-13T08:47:06.956868",
+    "question": "explain uploaded readme file",
+    "answer": "I couldn't find relevant information in the indexed documentation to answer your question: **explain uploaded readme file**\n\nSuggestions:\n- Try rephrasing your question\n- Ensure the relevant documentation has been ingested via POST /ingest\n- Check GET /documents to see what's indexed",
+    "rating": "thumbs_down",
+    "comment": null,
+    "session_id": null
+  }
+]
