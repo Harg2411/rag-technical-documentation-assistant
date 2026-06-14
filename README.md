@@ -34,7 +34,7 @@ The system orchestrates complex workflows using a state machine architecture:
 Clone the repository and install the required dependencies:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Harg2411/rag-technical-documentation-assistant.git
 cd rag_assistant
 python3 -m venv venv
 source venv/bin/activate
